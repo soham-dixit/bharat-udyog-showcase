@@ -8,7 +8,7 @@ window.SCREENS = [
         "src": "assets/screens/ecommerce/01.webp",
         "w": 720,
         "h": 1600,
-        "caption": "Onboarding: Dak Ghar Niryat Kendra, the global storefront"
+        "caption": "Onboarding: the global storefront for Indian products"
       },
       {
         "src": "assets/screens/ecommerce/02.webp",
@@ -50,7 +50,7 @@ window.SCREENS = [
         "src": "assets/screens/ecommerce/08.webp",
         "w": 720,
         "h": 1600,
-        "caption": "DNK chatbot answering customer questions"
+        "caption": "Chatbot answering customer questions about exporting"
       }
     ]
   },
@@ -124,7 +124,7 @@ window.SCREENS = [
         "src": "assets/screens/postoffice/02.webp",
         "w": 1366,
         "h": 670,
-        "caption": "Current orders received at the Dak Ghar Niryat Kendra"
+        "caption": "Current orders received at the post office"
       },
       {
         "src": "assets/screens/postoffice/03.webp",
@@ -211,19 +211,19 @@ window.SCREENS = [
         "src": "assets/screens/admin/01.webp",
         "w": 1366,
         "h": 665,
-        "caption": "Super admin overview of all DNK centres"
+        "caption": "Admin overview of all post offices"
       },
       {
         "src": "assets/screens/admin/02.webp",
         "w": 1366,
         "h": 670,
-        "caption": "DNK centre directory"
+        "caption": "Post office directory"
       },
       {
         "src": "assets/screens/admin/03.webp",
         "w": 1366,
         "h": 670,
-        "caption": "Add a new DNK centre"
+        "caption": "Add a new post office"
       },
       {
         "src": "assets/screens/admin/04.webp",
