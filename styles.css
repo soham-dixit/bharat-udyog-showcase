@@ -104,7 +104,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero__grid { display: grid; gap: 3rem; align-items: center; }
 @media (min-width: 960px) { .hero__grid { grid-template-columns: 1.05fr 1fr; } }
 .hero__title { font-size: clamp(2.6rem, 1.6rem + 5vw, 4.6rem); margin: 1.1rem 0 .9rem; letter-spacing: -.02em; }
-.hero__lead { font-size: clamp(1.1rem, 1rem + .5vw, 1.3rem); color: var(--ink-2); max-width: 34ch; }
+.hero__lead { font-size: clamp(1.1rem, 1rem + .5vw, 1.3rem); color: var(--ink-2); max-width: 34ch; margin-bottom: 1.5rem; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .hero__facts { display: flex; gap: 2rem; margin: 2.25rem 0 0; }
 .hero__facts div { display: flex; flex-direction: column; }
