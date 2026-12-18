@@ -279,7 +279,7 @@
         <div class="arch reveal" tabindex="0" role="region" aria-label="Architecture diagram, scrolls horizontally on small screens">
           <svg viewBox="0 0 1000 540" role="img" aria-labelledby="arch-title arch-desc">
             <title id="arch-title">Bharat Udyog system architecture</title>
-            <desc id="arch-desc">Six client apps talk to a Node.js and Express core API backed by MongoDB and AWS S3, with Razorpay payments and JWT auth. The core API calls a FastAPI intelligence service for Gemini moderation, a chatbot, recommendations and LSTM demand forecasting. On-device features include ARCore, Google Maps, OpenRouteService and Firebase.</desc>
+            <desc id="arch-desc">Six client apps talk to a Node.js and Express core API backed by MongoDB and Firebase Storage, with Razorpay payments and JWT auth. The core API calls a FastAPI intelligence service for Gemini moderation, a chatbot, recommendations and LSTM demand forecasting. On-device features include ARCore, Google Maps, OpenRouteService and Firebase.</desc>
             <defs>
               <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6178"/></marker>
             </defs>
@@ -301,7 +301,7 @@
             <g class="a-core"><rect x="16" y="184" width="458" height="58" rx="10"/><text x="245" y="210">Node.js + Express API</text><text x="245" y="229" class="a-sub">Auth · orders · products · logistics · Swagger docs</text></g>
             <g class="a-node">
               <rect x="16" y="258" width="221" height="56" rx="9"/><text x="126" y="282">MongoDB</text><text x="126" y="300" class="a-sub">Primary database</text>
-              <rect x="253" y="258" width="221" height="56" rx="9"/><text x="363" y="282">AWS S3</text><text x="363" y="300" class="a-sub">Product images · KYC docs</text>
+              <rect x="253" y="258" width="221" height="56" rx="9"/><text x="363" y="282">Firebase Storage</text><text x="363" y="300" class="a-sub">Product images · KYC docs</text>
               <rect x="16" y="326" width="221" height="56" rx="9"/><text x="126" y="350">Razorpay</text><text x="126" y="368" class="a-sub">Payment gateway</text>
               <rect x="253" y="326" width="221" height="56" rx="9"/><text x="363" y="350">JWT + bcrypt</text><text x="363" y="368" class="a-sub">Encryption &amp; sessions</text>
             </g>
@@ -311,7 +311,7 @@
             <g class="a-core a-core--ai"><rect x="526" y="184" width="458" height="58" rx="10"/><text x="755" y="210">FastAPI ML Service</text><text x="755" y="229" class="a-sub">Python · TensorFlow/Keras · GenAI</text></g>
             <g class="a-node">
               <rect x="526" y="258" width="221" height="56" rx="9"/><text x="636" y="282">Product moderation</text><text x="636" y="300" class="a-sub">Gemini vs. export rules</text>
-              <rect x="763" y="258" width="221" height="56" rx="9"/><text x="873" y="282">Seller chatbot</text><text x="873" y="300" class="a-sub">LLaMA · OpenAI</text>
+              <rect x="763" y="258" width="221" height="56" rx="9"/><text x="873" y="282">Seller chatbot</text><text x="873" y="300" class="a-sub">OpenAI</text>
               <rect x="526" y="326" width="221" height="56" rx="9"/><text x="636" y="350">Recommendations</text><text x="636" y="368" class="a-sub">Content + collaborative + festival</text>
               <rect x="763" y="326" width="221" height="56" rx="9"/><text x="873" y="350">Demand forecasting</text><text x="873" y="368" class="a-sub">LSTM model</text>
             </g>
@@ -341,11 +341,11 @@
           <h2>What it's built with</h2>
         </header>
         <div class="tech reveal">
-          <div class="tech__group"><h3>Frontend</h3><ul><li style="--c:#61DAFB">React</li><li style="--c:#38BDF8">Tailwind CSS</li><li style="--c:#7E3AF2">Windmill UI</li><li style="--c:#FF6384">Chart.js</li></ul></div>
+          <div class="tech__group"><h3>Frontend</h3><ul><li style="--c:#61DAFB">React</li></ul></div>
           <div class="tech__group"><h3>Mobile</h3><ul><li style="--c:#02569B">Flutter</li><li style="--c:#7B1FA2">ARCore</li></ul></div>
           <div class="tech__group"><h3>Backend</h3><ul><li style="--c:#5FA04E">Node.js</li><li style="--c:#444">Express.js</li><li style="--c:#009688">FastAPI</li></ul></div>
-          <div class="tech__group"><h3>AI / ML</h3><ul><li style="--c:#4285F4">Gemini</li><li style="--c:#10A37F">OpenAI</li><li style="--c:#0467DF">LLaMA</li><li style="--c:#FF6F00">TensorFlow · Keras</li></ul></div>
-          <div class="tech__group"><h3>Data &amp; storage</h3><ul><li style="--c:#47A248">MongoDB</li><li style="--c:#FFCA28">Firebase</li><li style="--c:#FF9900">AWS S3</li></ul></div>
+          <div class="tech__group"><h3>AI / ML</h3><ul><li style="--c:#4285F4">Gemini</li><li style="--c:#10A37F">OpenAI</li><li style="--c:#FF6F00">TensorFlow · Keras</li></ul></div>
+          <div class="tech__group"><h3>Data &amp; storage</h3><ul><li style="--c:#47A248">MongoDB</li><li style="--c:#FFCA28">Firebase</li></ul></div>
           <div class="tech__group"><h3>APIs &amp; SDKs</h3><ul><li style="--c:#0C2451">Razorpay</li><li style="--c:#34A853">Google Maps</li><li style="--c:#E8452C">OpenRouteService</li></ul></div>
           <div class="tech__group"><h3>DevOps</h3><ul><li style="--c:#000">Vercel</li><li style="--c:#46E3B7">Render</li><li style="--c:#181717">GitHub</li></ul></div>
         </div>
@@ -430,7 +430,7 @@
         <li data-link="linkedin"><a target="_blank" rel="noopener">LinkedIn</a></li>
         <li data-link="portfolio"><a target="_blank" rel="noopener">Portfolio</a></li>
       </ul>
-      <p class="footer__disclaimer">A student hackathon project. Not an official India Post / Department of Posts website and not affiliated with them.</p>
+      <p class="footer__disclaimer">A hackathon project. Not an official India Post / Department of Posts website and not affiliated with them.</p>
     </div>
   </footer>
 
