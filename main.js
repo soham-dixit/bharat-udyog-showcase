@@ -88,7 +88,10 @@
       });
       panel.setAttribute('aria-labelledby', tabs[i].id);
       renderPanel(panel, screens[i]);
-      tabs[i].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      // Keep the active tab visible inside the tab strip only; scrollIntoView would also scroll the page.
+      var t = tabs[i], bar = tablist;
+      if (t.offsetLeft < bar.scrollLeft) bar.scrollLeft = t.offsetLeft - 8;
+      else if (t.offsetLeft + t.offsetWidth > bar.scrollLeft + bar.clientWidth) bar.scrollLeft = t.offsetLeft + t.offsetWidth - bar.clientWidth + 8;
       if (focus) tabs[i].focus();
     }
 
