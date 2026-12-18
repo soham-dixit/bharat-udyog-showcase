@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var config = window.SITE_CONFIG || { videoId: '', links: {} };
+  var config = window.SITE_CONFIG || { links: {} };
   var screens = window.SCREENS || [];
 
   function el(tag, attrs, children) {
@@ -161,31 +161,6 @@
     });
   }
 
-  /* ---------- Video ---------- */
-  function initVideo() {
-    var box = document.querySelector('[data-video]');
-    var id = (config.videoId || '').trim();
-    if (!box || !/^[\w-]{6,20}$/.test(id)) return;
-
-    box.classList.add('has-video');
-    box.innerHTML = '';
-    var thumb = el('img', { src: 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg', alt: '', loading: 'lazy' });
-    thumb.addEventListener('error', function () { thumb.remove(); });
-    var btn = el('button', { class: 'video__play', type: 'button', 'aria-label': 'Play the Bharat Udyog walkthrough video' }, [thumb]);
-    btn.appendChild(el('span', { html: iconSvg('i-play') }));
-    btn.addEventListener('click', function () {
-      var iframe = el('iframe', {
-        src: 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0',
-        title: 'Bharat Udyog walkthrough',
-        allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture',
-        allowfullscreen: ''
-      });
-      box.replaceChild(iframe, btn);
-      iframe.focus();
-    });
-    box.appendChild(btn);
-  }
-
   /* ---------- Footer links ---------- */
   function initLinks() {
     var links = config.links || {};
@@ -217,7 +192,6 @@
   initNav();
   initGallery();
   initLightbox();
-  initVideo();
   initLinks();
   initReveal();
 })();
