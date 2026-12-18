@@ -50,7 +50,7 @@ window.SCREENS = [
         "src": "assets/screens/ecommerce/08.webp",
         "w": 720,
         "h": 1600,
-        "caption": "Chatbot answering customer questions about exporting"
+        "caption": "Help center: answers on tracking, AR and pricing"
       }
     ]
   },
