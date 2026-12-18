@@ -14,7 +14,6 @@
 
   --f-head: "Fraunces", Georgia, "Times New Roman", serif;
   --f-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --f-deva: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
 
   --radius: 14px;
   --shadow: 0 1px 2px rgba(27,35,64,.06), 0 8px 24px rgba(27,35,64,.08);
@@ -105,10 +104,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero__grid { display: grid; gap: 3rem; align-items: center; }
 @media (min-width: 960px) { .hero__grid { grid-template-columns: 1.05fr 1fr; } }
 .hero__title { font-size: clamp(2.6rem, 1.6rem + 5vw, 4.6rem); margin: 1.1rem 0 .9rem; letter-spacing: -.02em; }
-.hero__deva { display: block; font-family: var(--f-deva); font-size: .42em; font-weight: 600; color: var(--postal-red); letter-spacing: 0; margin-top: .4rem; }
 .hero__lead { font-size: clamp(1.1rem, 1rem + .5vw, 1.3rem); color: var(--ink-2); max-width: 34ch; }
-.hero__meta { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.25rem 0 1.75rem; }
-.hero__meta span { font-size: .82rem; font-weight: 500; color: var(--muted); border: 1px dashed #C9BB9E; padding: .2rem .6rem; border-radius: 6px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .hero__facts { display: flex; gap: 2rem; margin: 2.25rem 0 0; }
 .hero__facts div { display: flex; flex-direction: column; }
@@ -119,7 +115,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 640px) { .hero__visual { min-height: 440px; } }
 .browser--hero { position: absolute; top: 8%; left: 0; width: 88%; transform: rotate(-2deg); }
 .phone--hero { position: absolute; right: 2%; bottom: 0; width: 34%; max-width: 210px; transform: rotate(4deg); }
-.postmark--hero { position: absolute; top: -4%; right: 4%; width: 120px; z-index: 3; transform: rotate(12deg); opacity: .9; }
 
 /* ============ Device frames ============ */
 .browser { background: var(--paper); border-radius: 12px; box-shadow: var(--shadow), 0 30px 60px -20px rgba(27,35,64,.25); overflow: hidden; border: 1px solid var(--line); }
