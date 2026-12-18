@@ -204,7 +204,7 @@ window.SCREENS = [
   },
   {
     "id": "admin",
-    "label": "Super Admin",
+    "label": "Admin Portal",
     "kind": "web",
     "items": [
       {
