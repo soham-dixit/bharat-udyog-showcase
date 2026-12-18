@@ -6,7 +6,7 @@
 window.SITE_CONFIG = {
   links: {
     github: '',
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/soham-dixit/',
     portfolio: ''
   }
 };
